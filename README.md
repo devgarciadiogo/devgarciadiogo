@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/devgarciadiogo/devgarciadiogo/main/assets/banner.png" alt="Diogo Garcia - Backend Java Developer" width="100%">
+   <img src="./assets/banner.png" alt="Diogo Garcia - Backend Java Developer">
 </p>
 
 <br>
