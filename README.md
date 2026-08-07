@@ -1,4 +1,3 @@
-<img src="./assets/banner.png">
 <!-- Banner -->
 
 <p align="center">
