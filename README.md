@@ -24,13 +24,13 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante de **Ciência da Computação**, com foco no desenvolvimento **Backend utilizando Java**.
+Sou estudante de **Ciência da Computação** e **Backend Java Developer**, focado em construir uma base sólida em desenvolvimento de software.
 
-Atualmente, estou aprofundando meus conhecimentos em **Java, Spring Boot, APIs REST, bancos de dados e segurança**, enquanto desenvolvo projetos para aplicar na prática os conceitos aprendidos.
+Atualmente, venho aprofundando meus conhecimentos no ecossistema **Java + Spring**, desenvolvendo projetos próprios para transformar teoria em prática e entender como sistemas reais são estruturados.
 
-Também venho estudando **Engenharia de Software**, com foco em princípios **SOLID, MVC, arquitetura em camadas, boas práticas, organização e documentação de sistemas**.
+Além da programação, estudo conceitos de **Engenharia de Software**, como **SOLID, MVC, arquitetura em camadas, Clean Code, documentação e boas práticas de desenvolvimento**.
 
-Meu objetivo é conquistar minha **primeira oportunidade profissional como desenvolvedor Backend Java**, contribuindo com projetos reais e evoluindo continuamente como profissional.
+🎯 Atualmente, estou em busca da minha **primeira oportunidade profissional como desenvolvedor Backend Java**, onde possa aprender com experiências reais, contribuir com a equipe e continuar evoluindo como profissional.
 
 ---
 
@@ -38,37 +38,33 @@ Meu objetivo é conquistar minha **primeira oportunidade profissional como desen
 
 ### 💰 Finance App
 
-Uma aplicação Backend desenvolvida para colocar em prática conceitos de desenvolvimento de software utilizando o ecossistema Java.
+**Finance App** é uma aplicação Backend desenvolvida com Java e Spring Boot para gerenciamento de finanças pessoais.
 
-**Tecnologias utilizadas:**
+O projeto foi criado como parte da minha evolução no desenvolvimento Backend, permitindo aplicar na prática conceitos de **APIs REST, persistência de dados, autenticação e segurança**.
 
-`Java` `Spring Boot` `PostgreSQL` `JPA` `REST API` `JWT` `Maven`
+**Stack principal:**
 
-O projeto está sendo desenvolvido com foco em **organização, segurança, persistência de dados e boas práticas de desenvolvimento**.
+`Java` `Spring Boot` `JPA / Hibernate` `PostgreSQL` `JWT` `Maven`
 
-<p align="center">
-  <a href="https://github.com/devgarciadiogo/finance-app">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-FF7800?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
-  </a>
-</p>
+🔗 **[Ver repositório](https://github.com/devgarciadiogo/finance-app)**
 
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
 
-### Backend
+### ☕ Backend
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
 </p>
 
-### Banco de Dados
+### 🗄️ Banco de Dados
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgresql" />
 </p>
 
-### Ferramentas
+### 🔧 Ferramentas
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,idea" />
@@ -78,39 +74,36 @@ O projeto está sendo desenvolvido com foco em **organização, segurança, pers
 
 ## 📚 Atualmente estudando
 
-```text
-Java
-├── Programação Orientada a Objetos
-├── Collections & Streams
-└── Boas práticas
-
-Spring Boot
-├── APIs REST
-├── JPA / Hibernate
-├── Spring Security
-└── JWT
-
-Engenharia de Software
-├── MVC
-├── SOLID
-├── Arquitetura em camadas
-├── Clean Code
-└── Documentação
-
-Ferramentas
-├── PostgreSQL
-├── Git / GitHub
-├── Maven
-└── Docker
-```
+| Área | Foco |
+|---|---|
+| ☕ **Java** | POO, Collections, Streams e boas práticas |
+| 🌱 **Spring Boot** | APIs REST, JPA / Hibernate e desenvolvimento Backend |
+| 🔐 **Segurança** | Spring Security e JWT |
+| 🏗️ **Engenharia de Software** | SOLID, MVC, arquitetura em camadas e Clean Code |
+| 🗄️ **Banco de Dados** | SQL e PostgreSQL |
+| 🐳 **Ferramentas** | Git, GitHub, Maven e Docker |
+| 📝 **Documentação** | Organização e documentação de sistemas |
 
 ---
 
 ## 📊 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devgarciadiogo&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF7800&icon_color=FF7800&text_color=FFFFFF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgarciadiogo&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF7800&text_color=FFFFFF" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devgarciadiogo&theme=github_dark"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devgarciadiogo&theme=github_dark"
+    width="49%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=devgarciadiogo&theme=github_dark"
+    width="49%"
+  />
 </p>
 
 ---
@@ -119,9 +112,9 @@ Ferramentas
 
 > **Learn. Build. Improve.**
 
-Estou buscando minha primeira oportunidade profissional na área de desenvolvimento, onde possa transformar o conhecimento adquirido durante minha formação em **experiência prática**, trabalhar em equipe e continuar evoluindo como desenvolvedor.
+Estou construindo minha carreira com foco em **Backend Java**, buscando transformar conhecimento em experiência prática e desenvolver sistemas cada vez mais seguros, organizados, escaláveis e fáceis de manter.
 
-Meu foco está em construir uma base sólida em **Backend Java** e, ao longo da minha jornada, me tornar um profissional capaz de desenvolver sistemas seguros, organizados, escaláveis e fáceis de manter.
+Meu objetivo é crescer como desenvolvedor através de **projetos reais, aprendizado contínuo e boas práticas de Engenharia de Software**.
 
 ---
 
