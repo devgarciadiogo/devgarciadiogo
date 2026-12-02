@@ -88,18 +88,18 @@
 <br />
 -->
 
-<!-- ESTATÍSTICAS DO GITHUB (TOKYO NIGHT) -->
+<!-- ESTATÍSTICAS DO GITHUB (GERADAS LOCALMENTE - TOKYO NIGHT) -->
 <div align="center">
   <h2>📊 GitHub Analytics</h2>
   <p>
-    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devgarciadiogo&theme=tokyonight" alt="Diogo GitHub Stats" />
-    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=devgarciadiogo&theme=tokyonight" alt="Top Languages" />
+    <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details & Activity" />
+  </p>
+  <p>
+    <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Diogo GitHub Stats" />
+    <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" />
   </p>
   <p>
     <img src="https://streak-stats.demolab.com?user=devgarciadiogo&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=7aa2f7&currStreakLabel=7dcfff" alt="GitHub Streak" />
-  </p>
-  <p>
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devgarciadiogo&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=7dcfff" alt="Activity Graph" />
   </p>
 </div>
 
