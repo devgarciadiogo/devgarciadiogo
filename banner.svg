@@ -1,0 +1,48 @@
+<svg width="100%" height="210" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27" />
+      <stop offset="55%" stop-color="#24283b" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="210" rx="12" fill="url(#bg)" />
+
+  
+  <path fill="url(#wave1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M0,145 C300,195 450,95 750,145 C950,180 1100,120 1200,140 L1200,210 L0,210 Z;
+      M0,130 C250,90 550,190 850,130 C1020,100 1120,165 1200,135 L1200,210 L0,210 Z;
+      M0,145 C300,195 450,95 750,145 C950,180 1100,120 1200,140 L1200,210 L0,210 Z
+    " />
+  </path>
+
+  
+  <path fill="url(#wave2)">
+    <animate attributeName="d" dur="11s" repeatCount="indefinite" values="
+      M0,160 C320,115 520,195 820,150 C1000,125 1120,175 1200,155 L1200,210 L0,210 Z;
+      M0,150 C280,195 580,110 880,160 C1050,185 1140,130 1200,150 L1200,210 L0,210 Z;
+      M0,160 C320,115 520,195 820,150 C1000,125 1120,175 1200,155 L1200,210 L0,210 Z
+    " />
+  </path>
+
+  
+  <text x="50%" y="85" text-anchor="middle" fill="#ffffff" font-family="&#39;Segoe UI&#39;, Ubuntu, Sans-Serif" font-size="46" font-weight="700" letter-spacing="1">
+    Diogo Garcia
+  </text>
+  <text x="50%" y="122" text-anchor="middle" fill="#c0caf5" font-family="&#39;Fira Code&#39;, monospace, Sans-Serif" font-size="17" font-weight="500">
+    QA Apprentice | Python &amp; Automation | Future Data &amp; AI Explorer
+  </text>
+</svg>
