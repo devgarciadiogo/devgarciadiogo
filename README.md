@@ -21,6 +21,16 @@
 
 <br />
 
+<!-- SPOTIFY NOW PLAYING -->
+<div align="center">
+  <h3>🎧 Vibing to</h3>
+  <a href="https://open.spotify.com">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=cs0kk8teaou9zc1thj0bga0x2&cover_image=true&theme=compact&show_offline=true&background_color=1a1b27&interchange=true&bar_color=7aa2f7&bar_color_cover=false" alt="Spotify Now Playing" />
+  </a>
+</div>
+
+<br />
+
 <!-- SOBRE MIM / ABOUT ME (BILÍNGUE) -->
 <table>
   <tr>
