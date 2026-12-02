@@ -27,7 +27,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🇧🇷 Sobre Mim</h3>
+      <h3 align="center">Sobre Mim</h3>
       <ul>
         <li>👋 Olá! Eu sou o <strong>Diogo Garcia</strong>, apaixonado por tecnologia, qualidade de software e resolução de problemas.</li>
         <li>🧪 Atualmente atuo como <strong>Jovem Aprendiz de QA (Quality Assurance)</strong>, ajudando a garantir sistemas mais confiáveis, estáveis e bem testados.</li>
@@ -36,7 +36,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🇺🇸 About Me</h3>
+      <h3 align="center">About Me</h3>
       <ul>
         <li>👋 Hi there! I'm <strong>Diogo Garcia</strong>, passionate about technology, software quality, and problem-solving.</li>
         <li>🧪 Currently working as a <strong>QA (Quality Assurance) Apprentice</strong>, helping ensure reliable, stable, and well-tested software.</li>
