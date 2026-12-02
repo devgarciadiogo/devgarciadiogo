@@ -1,6 +1,6 @@
 <!-- HEADER BANNER ANIMADO (TOKYO NIGHT) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:7aa2f7,100:bb9af7&height=210&section=header&text=Diogo%20Garcia&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=QA%20Apprentice%20%7C%20Python%20%26%20Automation%20%7C%20Future%20Data%20%26%20AI%20Explorer&descSize=17&descAlignY=58&descColor=c0caf5&animation=fadeIn" alt="Diogo Garcia Banner" />
+  <img src="./banner.svg" width="100%" alt="Diogo Garcia Banner" />
 </div>
 
 <!-- TEXTO DIGITADO DINAMICAMENTE -->
@@ -92,11 +92,14 @@
 <div align="center">
   <h2>📊 GitHub Analytics</h2>
   <p>
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=devgarciadiogo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" alt="Diogo GitHub Stats" />
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgarciadiogo&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
+    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devgarciadiogo&theme=tokyonight" alt="Diogo GitHub Stats" />
+    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=devgarciadiogo&theme=tokyonight" alt="Top Languages" />
   </p>
   <p>
     <img src="https://streak-stats.demolab.com?user=devgarciadiogo&theme=tokyonight&hide_border=true&background=1a1b27&ring=bb9af7&fire=7aa2f7&currStreakLabel=7dcfff" alt="GitHub Streak" />
+  </p>
+  <p>
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devgarciadiogo&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=7dcfff" alt="Activity Graph" />
   </p>
 </div>
 
