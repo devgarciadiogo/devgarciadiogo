@@ -12,6 +12,8 @@
 
 <!-- BADGES DE CONTATO -->
 <div align="center">
+  <a href="https://portfolio-diogo-garcia.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfólio-1a1b27?style=for-the-badge&logo=vercel&logoColor=9ece6a" alt="Portfólio" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/diogogarciadev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
   &nbsp;
   <a href="mailto:diogogarcia0511@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" /></a>
@@ -32,6 +34,7 @@
         <li>👋 Olá! Eu sou o <strong>Diogo Garcia</strong>, apaixonado por tecnologia, qualidade de software e resolução de problemas.</li>
         <li>🧪 Atualmente atuo como <strong>Jovem Aprendiz de QA (Quality Assurance)</strong>, ajudando a garantir sistemas mais confiáveis, estáveis e bem testados.</li>
         <li>🐍 Aprofundando meus conhecimentos em <strong>Python</strong> com foco em <strong>Automação, Ciência de Dados e Inteligência Artificial</strong>.</li>
+        <li>🌐 Conheça meus projetos e minha trajetória no meu <a href="https://SEU-LINK-AQUI.vercel.app" target="_blank"><strong>Portfólio Online</strong></a>.</li>
         <li>🎮 <strong>Fora do código:</strong> Você provavelmente vai me encontrar jogando videogame, apreciando um bom café ☕ ou aproveitando o tempo com o amor da minha vida ❤️.</li>
       </ul>
     </td>
@@ -41,6 +44,7 @@
         <li>👋 Hi there! I'm <strong>Diogo Garcia</strong>, passionate about technology, software quality, and problem-solving.</li>
         <li>🧪 Currently working as a <strong>QA (Quality Assurance) Apprentice</strong>, helping ensure reliable, stable, and well-tested software.</li>
         <li>🐍 Deepening my knowledge in <strong>Python</strong> toward <strong>Automation, Data Science, and Artificial Intelligence</strong>.</li>
+        <li>🌐 Explore my projects and journey on my <a href="https://SEU-LINK-AQUI.vercel.app" target="_blank"><strong>Portfolio Website</strong></a>.</li>
         <li>🎮 <strong>Beyond the code:</strong> You'll probably find me playing video games, enjoying a good cup of coffee ☕, or spending time with the love of my life ❤️.</li>
       </ul>
     </td>
